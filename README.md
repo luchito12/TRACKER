@@ -164,10 +164,6 @@ Si el procesador se calienta:
 - **`operator torchvision::nms does not exist` en el `.exe`**: el `.exe` se generó sin incluir `torch` y `torchvision` completos. Usá el `build_exe.bat` incluido.
 - **No encuentra ninguna cámara**: abrí Camo Studio y conectá el celular antes de ejecutar, o cerrá otras apps que estén usando la cámara.
 
-## Licencia
-
-Agregá acá la licencia que prefieras (por ejemplo MIT).
-
 ## Créditos
 
 Hecho con [OpenCV](https://opencv.org/), [MediaPipe](https://developers.google.com/mediapipe), [Ultralytics YOLO](https://github.com/ultralytics/ultralytics) y [PyTorch](https://pytorch.org/). Camo Studio es una aplicación de terceros y este proyecto no está afiliado a ella.
